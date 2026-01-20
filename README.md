@@ -68,7 +68,7 @@ automation/
 
 ## 🛠️ Technologies & Tools
 
-* **Python 3.x**
+* **Python 3.12.7**
 * Standard libraries: `os`, `sys`, `shutil`, `pathlib`, `subprocess`
 * Data tools: `numpy`, `pandas`, `matplotlib`
 * Automation tools: `schedule`, `pyautogui`, `selenium`
